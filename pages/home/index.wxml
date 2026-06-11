@@ -12,8 +12,8 @@
             <t-swiper
               list="{{swiperList}}"
               navigation="{{ { type: 'dots-bar' } }}"
-              height="488rpx"
-              style="width: 340rpx"
+              height="526rpx"
+              style="width: 100%"
             />
             <card
               wx:for="{{cardInfo}}"
